@@ -1,15 +1,18 @@
 # enyim/homebrew-tap
 
-Homebrew tap for enyim tools.
+Homebrew tap (macOS / Linux) and Scoop bucket (Windows) for enyim tools.
 
-## Install
+## macOS / Linux (Homebrew)
 
 ```sh
 brew install enyim/tap/bramble
+brew upgrade enyim/tap/bramble
 ```
 
-## Upgrade
+## Windows (Scoop)
 
-```sh
-brew upgrade enyim/tap/bramble
+```powershell
+scoop bucket add enyim https://github.com/enyim/homebrew-tap
+scoop install enyim/bramble
+scoop update bramble
 ```
