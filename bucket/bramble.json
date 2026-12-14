@@ -1,11 +1,11 @@
 {
-  "version": "0.0.16",
+  "version": "0.0.18",
   "description": "Terminal Git UI",
   "homepage": "https://github.com/enyim/homebrew-tap",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.16/Bramble-0.0.16-win-x64.zip",
-      "hash": "1143338392a968536eeddf056e2944cba6ba308d8f334d79eafbe0828034f49a"
+      "url": "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.18/Bramble-0.0.18-win-x64.zip",
+      "hash": "c00f37d06bba457cf14b09dc5bc8943843f8b467488ab27a6d15ea8bb2753d1e"
     }
   },
   "bin": [
