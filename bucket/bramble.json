@@ -1,18 +1,18 @@
 {
-  "version": "0.0.18",
+  "version": "0.0.20",
   "description": "Terminal Git UI",
   "homepage": "https://github.com/enyim/homebrew-tap",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.18/Bramble-0.0.18-win-x64.zip",
-      "hash": "c00f37d06bba457cf14b09dc5bc8943843f8b467488ab27a6d15ea8bb2753d1e"
+      "url": "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.20/Bramble-0.0.20-win-x64.zip",
+      "hash": "8c1b97bd01d85ce2f10177c06a742df3ac1af5842d191c8b0f2554cb3c45c173"
     }
   },
   "bin": [
     ["Bramble.exe", "bramble"]
   ],
   "notes": [
-    "Custom UI and syntax themes can be placed in %APPDATA%\Bramble\themes and %APPDATA%\Bramble\syntax.",
+    "Custom UI and syntax themes can be placed in %APPDATA%\\Bramble\\themes and %APPDATA%\\Bramble\\syntax.",
     "Bramble initializes these folders with README files on first run."
   ]
 }
