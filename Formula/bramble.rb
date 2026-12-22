@@ -1,19 +1,19 @@
 class Bramble < Formula
   desc "Terminal Git UI"
   homepage "https://github.com/enyim/homebrew-tap"
-  version "0.0.20"
+  version "0.0.24"
 
   on_macos do
     on_arm do
-      url "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.20/Bramble-0.0.20-osx-arm64.zip"
-      sha256 "f642782ceae6b2fb8bbee32415b1bf5e9a256d9c194d1d76c9bcb21eb390b710"
+      url "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.24/Bramble-0.0.24-osx-arm64.zip"
+      sha256 "3c49fc6effe1e5f705e1832ded808e6607724cd6c3549aed14c9be64967cd291"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.20/Bramble-0.0.20-linux-x64.zip"
-      sha256 "4746ac0b1908004b84f0c9c95599890a34f62a47de1676d3b94320122e870521"
+      url "https://github.com/enyim/homebrew-tap/releases/download/bramble-0.0.24/Bramble-0.0.24-linux-x64.zip"
+      sha256 "240655f1cec6105c42b46eadf5e73df03255c2f0f4bc738f885620ae6371b212"
     end
   end
 
